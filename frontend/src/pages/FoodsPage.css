@@ -1,0 +1,324 @@
+.foods-page {
+  padding-top: 16px;
+  padding-bottom: 72px;
+}
+
+.logging-context-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 11px 18px;
+  margin-bottom: 22px;
+  border-radius: var(--radius-md);
+  background-color: var(--color-sage);
+  color: var(--color-forest);
+  font-size: 13.5px;
+}
+
+.context-back-link {
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: var(--color-pink);
+  text-underline-offset: 3px;
+}
+
+/* Header */
+.foods-header {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: end;
+  gap: 28px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--border-subtle);
+  margin-bottom: 20px;
+}
+
+.foods-header-copy h1 {
+  margin-top: 6px;
+  font-size: clamp(2rem, 3.6vw, 2.8rem);
+  line-height: 1.08;
+}
+
+.foods-header-copy p {
+  margin-top: 8px;
+  max-width: 520px;
+  color: var(--color-ink-secondary);
+  font-size: 14.5px;
+}
+
+.foods-search-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.foods-search-input {
+  width: 100%;
+  padding: 13px 44px 13px 18px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background-color: var(--color-white);
+  font-size: 14.5px;
+  color: var(--color-ink);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.foods-search-input:focus {
+  outline: none;
+  border-color: var(--color-forest);
+  box-shadow: 0 0 0 3px rgba(18, 48, 42, 0.08);
+}
+
+.search-spinner {
+  position: absolute;
+  right: 16px;
+}
+
+/* Filters */
+.foods-filters {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.category-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.category-pill {
+  padding: 7px 15px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--color-white);
+  color: var(--color-ink-secondary);
+  font-size: 13px;
+  font-weight: 600;
+  transition: all var(--transition-fast);
+}
+
+.category-pill:hover {
+  border-color: var(--color-forest);
+  color: var(--color-forest);
+}
+
+.category-pill.is-active {
+  background-color: var(--color-forest);
+  border-color: var(--color-forest);
+  color: var(--color-white);
+}
+
+.diet-pills {
+  display: inline-flex;
+  padding: 3px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-paper);
+  border: 1px solid var(--border-subtle);
+}
+
+.diet-pill {
+  padding: 5px 12px;
+  border: none;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--color-ink-secondary);
+  transition: all var(--transition-fast);
+}
+
+.diet-pill.is-active {
+  background-color: var(--color-white);
+  color: var(--color-forest);
+}
+
+.foods-toast {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.toast-link {
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: var(--color-pink);
+  text-underline-offset: 3px;
+}
+
+.foods-count {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--color-ink-muted);
+  margin-bottom: 14px;
+}
+
+/* Gallery Grid */
+.foods-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.food-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.food-card:hover {
+  border-color: var(--color-forest);
+  transform: translateY(-2px);
+}
+
+.food-card-trigger {
+  width: 100%;
+  height: 100%;
+  border: none;
+  background: transparent;
+  padding: 0;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+}
+
+.food-card-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background-color: var(--color-sage);
+  overflow: hidden;
+}
+
+.food-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 350ms ease;
+}
+
+.food-card:hover .food-card-media img {
+  transform: scale(1.03);
+}
+
+.food-diet-tag {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 9px;
+  border-radius: var(--radius-pill);
+  background-color: rgba(255, 255, 255, 0.94);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--color-forest);
+}
+
+.food-diet-tag i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+
+.food-diet-tag.is-veg i {
+  background-color: #1c7c54;
+}
+
+.food-diet-tag.is-nonveg i {
+  background-color: var(--color-pink);
+}
+
+.food-card-body {
+  padding: 16px 18px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+  width: 100%;
+}
+
+.food-card-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--color-ink-muted);
+}
+
+.food-category {
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+}
+
+.food-card-title {
+  font-size: 20px;
+  line-height: 1.22;
+}
+
+.food-card-footer {
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.food-calories {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--color-forest);
+}
+
+.food-macros {
+  font-size: 12px;
+  color: var(--color-ink-muted);
+}
+
+.foods-empty {
+  padding: 56px 24px;
+  background-color: var(--color-white);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.foods-empty p {
+  color: var(--color-ink-secondary);
+  margin-bottom: 6px;
+}
+
+@media (max-width: 960px) {
+  .foods-header {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .foods-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 580px) {
+  .foods-grid {
+    grid-template-columns: 1fr;
+  }
+}

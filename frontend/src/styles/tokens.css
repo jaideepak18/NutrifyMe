@@ -1,0 +1,39 @@
+:root {
+  /* Core Brand Palette */
+  --color-forest: #12302A;
+  --color-forest-soft: #1B423A;
+  --color-sage: #DDE6DA;
+  --color-sage-muted: #C9D6C5;
+  --color-pink: #FF2E8A;
+  --color-pink-soft: rgba(255, 46, 138, 0.12);
+
+  /* Surfaces & Neutrals */
+  --color-white: #FFFFFF;
+  --color-canvas: #FAF9F5;
+  --color-paper: #F4F2EC;
+  --color-ink: #16211E;
+  --color-ink-secondary: #43524D;
+  --color-ink-muted: #6C7A75;
+
+  /* Borders & Hairlines */
+  --border-subtle: rgba(18, 48, 42, 0.11);
+  --border-strong: rgba(18, 48, 42, 0.24);
+  --border-sage: rgba(221, 230, 218, 0.22);
+
+  /* Typography */
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Radii — restrained & editorial (not puffy) */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+
+  /* Spacing & Layout */
+  --container-max: 1200px;
+  --nav-height: 76px;
+  --transition-fast: 180ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --transition-base: 260ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
